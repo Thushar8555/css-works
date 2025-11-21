@@ -1,0 +1,27 @@
+.flex-container{
+    width: 75%;
+    min-height: 450px;
+    background-color: blueviolet;
+    border: 2px solid black;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+.flex-item{
+    width: 20%;
+    height: 200px;
+    background-color: blue;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+}           
+body{
+    display: flex;
+    justify-content: center;
+    align-items:center ;
+    height: 100vh;
+}

@@ -1,0 +1,23 @@
+.parent{
+    width: 50%;
+    height: 350px;
+    background-color: aqua;
+    position: relative;
+}
+.child-box{
+    width: 200px;
+    height: 200px;
+    background-color: brown;
+    position: absolute;
+    top: 0%;
+    right: 0%;
+    transform: translate(50%,-50%);
+
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: blue;
+    height: 100vh;
+}

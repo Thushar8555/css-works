@@ -1,0 +1,30 @@
+.left{
+    width: 350px;
+    height: 100px;
+    background-color: rgb(22, 46, 22);
+    border: 2px solid green;
+    border-radius: 5px;
+    margin-top: 20px;
+    text-align: center;
+
+}
+.center{
+    width: 350px;
+    height: 100px;
+    background-color: rgb(22, 46, 22);
+    border: 2px solid green;
+    border-radius: 5px;
+    margin-left: 600px;
+    margin-top: 200px;
+    text-align: center;
+}
+.Right{
+     width: 350px;
+    height: 100px;
+    background-color: rgb(22, 46, 22);
+    border: 2px solid green;
+    border-radius: 5px;
+    margin-left: 1150px;
+    margin-top: 200px;
+    text-align: center;
+}

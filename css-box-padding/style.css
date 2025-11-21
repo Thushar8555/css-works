@@ -1,0 +1,12 @@
+.hii{
+    height: 200px;
+    width: 200px;
+    background-color: green;
+    border: 2px solid black;
+    color: antiquewhite;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+    margin-top: 20px;
+    text-align: center;
+}

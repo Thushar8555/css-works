@@ -1,0 +1,32 @@
+body{
+    height: 100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+}
+.flex-container{
+background-color: rgb(5, 230, 230);
+min-height: 500px;
+width: 75%;
+display: flex;
+justify-content: space-evenly;
+align-items: center;
+
+}
+img{
+    width: 100%;
+}
+.flex-item{
+    width: 30%;
+}
+@media(max-width:500px){
+    .flex-container{
+        flex-direction: column;
+
+    }
+    .flex-item{
+        width: 40%;
+    }
+}

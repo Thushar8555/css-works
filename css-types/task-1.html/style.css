@@ -1,0 +1,21 @@
+.text-danger{
+    color: red;
+}
+.text-success{
+    color: green;
+}
+.text-warning{
+    color: yellow;
+}
+.text-center{
+    text-align: center;
+}
+.text-right{
+    text-align: right;
+}
+.text-left{
+    text-align: left;
+}
+.text-underline{
+    text-decoration:underline
+}

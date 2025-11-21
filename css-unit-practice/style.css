@@ -1,0 +1,29 @@
+.container{
+    width: 50%;
+    height: 400px;
+    background-color: aqua;
+    border: 2px solid green;
+    border-radius: 5px;
+}
+.vp-box{
+    width: 50vw;
+    height: 100px;
+    background-color: aquamarine;
+    border: 2px solid green;
+    border-radius: 5px;
+
+}
+.px-box{
+    width: 200px;
+    height: 100px;
+    background-color: azure;
+    border: 2px solid green;
+    border-radius: 5px;
+}
+.pc-box{
+    width:40% ;
+    height: 100px;
+    background-color: bisque;
+    border: 2px solid green;
+    border-radius: 5px;
+}

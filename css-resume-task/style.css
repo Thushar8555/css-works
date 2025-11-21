@@ -1,0 +1,175 @@
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.grid-parent{
+    width: 55%;
+    min-height: 100px;
+    background-color: rgb(154, 120, 76);
+    display: grid;
+    gap: 10px;
+    padding: 10px;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(4,1fr);
+    position: relative;
+
+}
+.grid-child:nth-child(1){
+    background-color: rgb(12, 12, 35);
+    
+}
+.grid-child img{
+    width: 200px;
+    height: 180px;
+    border-radius: 50%;
+    margin-left: 35px;
+    margin-top: 35px;
+}
+.grid-child:nth-child(2){
+    grid-column: 2/4;
+    background-color:rgb(12, 12, 35) ;
+}
+.grid-child:nth-child(3){
+    background-color: rgb(65, 186, 186);
+    grid-row: 2/5;
+}
+.grid-child:nth-child(4){
+    background-color: white;
+    grid-column: 2/4;
+}
+.grid-child:nth-child(5){
+    background-color: white;
+    grid-column: 2/4;
+}
+.grid-child:nth-child(6){
+    background-color: white;
+    grid-column: 2/4;
+}
+.grid-child h2{
+color: white;
+padding-left: 30px;
+padding-top: 20px;
+margin-top: 70px;
+}
+.grid-child h5{
+    color: white;
+    text-align: center;
+    padding-top: 10px;
+    border: 2px solid white;
+    width: 80%;
+    padding: 40px;
+    padding-bottom: 20px;
+    margin-left: 15px;
+    margin-bottom: 30px;
+    position: absolute;
+    top: -0.01%;
+    
+}
+.grid-child h4{
+    color: black;
+    margin-left: 20px;
+    font-size: 20px;
+}
+.grid-child p{
+    color: black;
+    margin-left: 10px;
+    margin-right: 10px;
+    line-height: 20px;
+}
+.grid-child a{
+    margin-left: 10px;
+    line-height: 20px;
+    text-decoration: none;
+}
+.grid-child h3{
+    border: 1px solid black;
+    margin-left: 10px;
+    margin-right: 10px;
+    text-align: center;
+    color: white;
+    background-color: rgb(12, 12, 35);
+    margin-top: 50px;
+}
+.grid-child li{
+    line-height: 40px;
+}
+#edu{
+    color: white;
+}
+.education{
+    color: white;
+    background-color:rgb(12, 12, 35);
+    text-align: center;
+    padding: 8px;
+    font-weight: bold;
+
+    
+}
+.degree{
+text-align: center;
+font-weight: bold;
+}
+.date{
+    font-weight: bold;
+}
+.university{
+    text-align: center;
+}
+#wx{
+    color: white;
+}
+.Work-Experience{
+    color: white;
+    background-color:rgb(12, 12, 35); 
+    text-align: center;
+    padding: 8px;
+    font-weight: bold;
+}
+.skill{
+    font-weight: bold;
+}
+.swimming{
+    font-weight: bold;
+}
+#aw{
+    color: white;
+}
+.Awards{
+    text-align: center;
+    background-color:rgb(12, 12, 35) ;
+    font-weight: bold;
+    padding: 10px;
+}
+.high{
+    text-align: center;
+    font-weight: bold;
+}
+.jan{
+    font-weight: bold;
+}
+.Games{
+    text-align: center;
+}
+.sky{
+    text-align:center ;
+    font-weight: bold;
+}
+.may{
+    font-weight: bold;
+}
+.fall{
+    text-align: center;
+}
+.grid-child :hover{
+    transform: scale(1.05);
+    
+}
+.grid-child{
+    transition: transform 0.5s linear;
+}
+.skills{
+    display: flex;
+    justify-content: space-evenly;
+}
